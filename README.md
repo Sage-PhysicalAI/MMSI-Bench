@@ -99,6 +99,7 @@ MMSI-Bench is structured around three fundamental spatial elements: camera (the 
 | GPT-5                        | 41.9     | Proprietary  |
 | o3                           | 41.0     | Proprietary  |
 | GPT-4.5                      | 40.3     | Proprietary  |
+| [Spatial Harness (Qwen3.5-27B)](https://github.com/tmlr-group/Spatial-Harness) | 39.5     | Open-source  |
 | SenseNova-SI-1.1-Qwen3-VL-8B | 38.1     | Open-source  |
 | Gemini-2.5-Pro--Thinking     | 37.0     | Proprietary  |
 | Gemini-2.5-Pro               | 36.9     | Proprietary  |
